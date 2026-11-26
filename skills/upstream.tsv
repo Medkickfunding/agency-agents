@@ -1,0 +1,7 @@
+# name	repo	commit	path inside repo (dir holding skill folders, or "." when the repo root is one skill)	mode
+hyperframes	heygen-com/hyperframes	7c217d9fdf3e32c628953f7325ddd90e0ff94392	skills	children
+gsap	greensock/gsap-skills	aed9cfd3277740755f6bfc1155c7aa645403b760	skills	children
+video-shotcraft	Vincentwei1021/video-shotcraft	1152363da5c824b32dba6d8a2ef7f935b677e445	.	self
+remotion	remotion-dev/skills	a3f4098a2afd0e13f6a6f8c8760e275f75457ea9	skills	children
+impeccable	pbakaus/impeccable	2fc5e1459efbbf06d92c7306517c286bf12490cf	plugin/skills	children
+anthropic	anthropics/skills	e4bb5d960d87126ff3b3a8af1a104b7db67560ba	skills	children
